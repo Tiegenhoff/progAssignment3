@@ -1,0 +1,44 @@
+[
+  {
+    "ContainingType": "progassignment3.Controllers.AccountController",
+    "Method": "SignIn",
+    "RelativePath": "api/account/signin",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "info",
+        "Type": "progassignment3.Models.SignInRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "progassignment3.Controllers.AccountController",
+    "Method": "SignOutUser",
+    "RelativePath": "api/account/signout",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "progassignment3.Controllers.AccountController",
+    "Method": "SignUp",
+    "RelativePath": "api/account/signup",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "info",
+        "Type": "progassignment3.Models.SignUpRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
